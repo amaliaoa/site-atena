@@ -39,3 +39,4 @@ Acesse `seusite.com.br/admin/` (ou "Área da equipe" no rodapé) e entre com e-m
   baixar planilha (CSV) e apagar.
 - **Mensagens:** tudo que chegou pelo "Fale conosco". Dá para responder por e-mail ou WhatsApp,
   marcar como respondida, baixar planilha e apagar.
+  Atualizado em dezembro de 2026.
